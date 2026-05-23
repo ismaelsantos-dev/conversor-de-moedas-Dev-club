@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight:  bold;
+}
+header{
+    background-color: #D10505;
+    text-align: center;
+    padding: 25px;
+    color: aliceblue;
+
+}
+body{
+    background-color: grey;
+}
+main{
+    
+  display: flex;
+    flex-direction: column;
+    padding: 72px;
+    font-weight: 15px;
+    align-items: center;
+    
+   
+}
+label{
+
+   width: 100%;
+   text-align: center;
+   padding: 3px;
+    color: #212325;
+   
+   
+}
+input{
+    width: 288px;
+    height: 30px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    outline: none;
+    list-style: none;
+    margin-top: 2%;
+}
+/* Para Chrome, Safari, Edge e Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Para Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+select{
+    appearance: none;
+    outline: none;
+    cursor: pointer;
+    text-align: center;
+    padding: 3px;
+    margin: 0px 10px;
+  
+}
+button{
+    background-color: #D10505;
+    padding: 6px;
+    color: aliceblue;
+    width: 201px;
+    border-radius: 14px;
+    cursor: pointer;
+}
+button:hover{
+    opacity: 95%;
+}
+button:active{
+    opacity: 70% ;
+
+}
+.bandeiras{
+    margin-top: 35px;
+    display: flex;
+    flex-direction:column ;
+   
+
+}
+.bnb,.bnbs{
+    border: 2px solid #D10505;
+    border-radius: 50%;
+}
+footer{
+    text-align: center;
+    margin-bottom: 3%;
+    padding: 1px;
+}
+div{
+    margin-bottom: 13px;
+    margin-top: 13px;
+    text-align: center;
+}
+p{
+    color: #212325;
+}
+
+
+    @media (max-width: 480px) {
+
+  select {
+    width: 65%;          /* Garante que o menu ocupe quase a largura toda do celular */
+    max-width: 150px;    /* Limita para não ficar gigante em celulares maiores */
+    height: 30px;        /* Altura ideal para o toque do dedo no mobile */
+    font-size: 16px;     /* Evita aquele zoom automático chato do navegador do celular */
+    display: block;
+    margin: 15px auto;   /* Centraliza o menu na tela do celular */
+  }
+}
